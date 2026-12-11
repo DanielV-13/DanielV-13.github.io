@@ -279,13 +279,14 @@ const PROJECTS = [
     tech: ["Android", "Java", "SQLite"],
     links: [{ t: "github", u: GH + "DanielV-13/Android-App-Encuestas-Offline" }] },
 
-  { id: "conv", theme: "ml", place: "uniovi", year: 2026, wip: true, file: "dense_vs_conv.ipynb", anim: "conv",
+  { id: "conv", media: ["anim", "assets/projects/g/conv-1.webp", "assets/projects/g/conv-2.webp", "assets/projects/g/conv-3.webp", "assets/projects/g/conv-4.webp", "assets/projects/g/conv-5.webp", "assets/projects/g/conv-6.webp"], theme: "ml", place: "uniovi", year: 2026, file: "dense_vs_conv.ipynb", anim: "conv",
     title: { en: "Dense vs. convolutional networks", es: "Redes densas frente a convolucionales" },
-    short: { en: "Comparing fully connected and convolutional architectures on the same task.", es: "Comparación de arquitecturas totalmente conectadas y convolucionales en la misma tarea." },
-    desc: { en: "Practical PL_03 of Data Analysis in Modern Physics (ADFM): a dense network and a convolutional one in PyTorch, compared on the same task.",
-            es: "Práctica PL_03 de Análisis de Datos en Física Moderna (ADFM): una red densa y una convolucional en PyTorch, comparadas en la misma tarea." },
-    did: { en: [], es: [] },
-    tech: ["Python", "PyTorch"],
+    short: { en: "A CNN with 9,098 parameters beats a dense network with 109,386. Why? Its inductive bias matches how images work.", es: "Una CNN con 9 098 parámetros supera a una red densa con 109 386. ¿Por qué? Su sesgo inductivo encaja con cómo son las imágenes." },
+    desc: { en: "Practical PL_03 of ADFM, from a notebook by Prof. Pietro Vischia: a dense network (MLP) and a convolutional one (CNN) classify MNIST digits under exactly the same conditions. How many parameters does each need to reach a given accuracy, and why? With 12× fewer parameters, the CNN makes 44% fewer errors (98.56% vs. 97.45%). The jet images of the LHC are the physics version of the same idea.",
+            es: "Práctica PL_03 de ADFM, a partir de un cuaderno del profesor Pietro Vischia: una red densa (MLP) y una convolucional (CNN) clasifican los dígitos de MNIST en exactamente las mismas condiciones. ¿Cuántos parámetros necesita cada una para una precisión dada, y por qué? Con 12 veces menos parámetros, la CNN comete un 44 % menos de errores (98.56 % frente a 97.45 %). Las jet images del LHC son la versión física de la misma idea." },
+    did: { en: ["Fixed nine bugs in the template, from labels all shown as 0 to a learning-rate scheduler that never ran", "Same training for both networks, so only the architecture changes: learning curves, confusion matrices and real timing", "Looked inside the trained CNN: its learned filters and feature maps on a 7", "Five experiments of my own, 3 seeds each: for 97% the MLP needs 24× more parameters; shuffling the pixels costs the CNN 4.3 points and the MLP nothing; the CNN beats the full-data MLP with 20% of the data"],
+           es: ["Corregí nueve errores del template, desde etiquetas que salían todas como 0 hasta un scheduler de la tasa de aprendizaje que nunca actuaba", "El mismo entrenamiento para ambas redes, para que solo cambie la arquitectura: curvas, matrices de confusión y tiempos reales", "Miré dentro de la CNN entrenada: sus filtros aprendidos y sus feature maps sobre un 7", "Cinco experimentos propios con 3 semillas cada uno: para el 97 % la MLP necesita 24 veces más parámetros; al desordenar los píxeles la CNN pierde 4.3 puntos y la MLP nada; la CNN supera a la MLP entrenada con todos los datos usando solo el 20 %"] },
+    tech: ["Python", "PyTorch", "torchvision", "scikit-learn", "pandas", "seaborn"],
     links: [{ t: "github", u: GH + "DanielV-13/ADFM----PL_03_dense_vs_convolutional.ipynb" }, { t: "colab", u: COLAB + "DanielV-13/ADFM----PL_03_dense_vs_convolutional.ipynb/blob/main/ADFM_PL_03_dense_vs_convolutional.ipynb" }] }
 ];
 
